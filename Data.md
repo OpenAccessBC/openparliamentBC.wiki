@@ -72,13 +72,13 @@ Display layout.
 | 4     | No home bar, no title. |
 
 #### mediastarttime
-The point in time that the video will start at, in the format YYYYMMDDHHMMSS. You can't seek before this time.
+The point in time that the video will start at, in the format `YYYYMMDDHHMMSS`. You can't seek before this time.
 
 #### mediaendtime
-The point in time that the video will end at, in the format YYYYMMDDHHMMSS. You can't seek or watch after this time (video ends).
+The point in time that the video will end at, in the format `YYYYMMDDHHMMSS`. You can't seek or watch after this time (video ends).
 
 #### startposition
-The number of seconds after the true beginning of the video to start at. Ignores mediastarttime.
+The number of seconds after the true beginning of the video to start at. Not influenced by `mediastarttime`.
 
 #### fk
 Load video by a name instead of by index. For example: `https://videoarchive.leg.bc.ca/Harmony/en/PowerBrowser/PowerBrowserV2?fk=202405151330-house`. Used to link videos directly from the Hansard scripts, which have this exact name in the `data-fk` attribute.
