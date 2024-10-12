@@ -30,13 +30,14 @@ Possible contexts (`class=`):
 
 ### HTML Tags and Attributes (2008)
 Similar to the 2017 version with the following differences:
+* Everything is at the top level of the body so there are a few extra tags and things are kind of mushed together.
 * No data timestamps on blurbs.
+* No video link.
 * All classes are in upper camel case.
   * Amendments are combined i.e. `AmendmentLevel1`.
   * `TimeLine` - Entirely different. Is a broken video link with the number of seconds passed in the text between square brackets.
   * `StyleLineTime` - Doesn't necessarily involve a time.
   * `SpeakerBegins` - Doesn't contain an id.
-* Everything is at the top level of the body so there are a few extra tags and things are kind of mushed together.
 
 ### HTML Tags and Attributes (old)
 * No classes.
