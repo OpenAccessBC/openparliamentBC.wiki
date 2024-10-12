@@ -84,7 +84,23 @@ The number of seconds after the true beginning of the video to start at. Not inf
 Load video by a name instead of by index. For example: `https://videoarchive.leg.bc.ca/Harmony/en/PowerBrowser/PowerBrowserV2?fk=202405151330-house`. Used to link videos directly from the Hansard scripts, which have this exact name in the `data-fk` attribute.
 
 ## Bills
-TODO
+| What | Example Link |
+|------|--------------|
+| Web List | https://www.bclaws.gov.bc.ca/civix/content/bills/?xsl=/templates/browse.xsl |
+| API List | https://www.bclaws.gov.bc.ca/civix/content/bills |
+| Bill | https://www.bclaws.gov.bc.ca/civix/document/id/bills/billsprevious/3rd42nd:gov11-3 |
+
+The list is actually difficult to navigate through, it's best to simply refer directly to the bill directly since they have a more uniform URL schema. The downside is that the current session is under a different namespace. 
+
+The URL format is `https://www.bclaws.gov.bc.ca/civix/document/id/bills/{namespace}/{session}{parliament}:{type}{index}-{reading}`
+
+* `namespace` - Either `billscurrent` or `billsprevious`
+* `session` - `1st`, `2nd`, `3rd`, etc.
+* `parliament` - `41st`, `42nd`, etc
+* `type` - `gov` for government bills, `m` for members' bills, `pr` for private bills
+* `index` - Bill index, starting from 1 (for actual bill numbers, members bills add 200, private bills add 400)
+* `reading` - `1`, `2`, or `3` for first, second, third reading respectively
+
 
 ## Members
 TODO
