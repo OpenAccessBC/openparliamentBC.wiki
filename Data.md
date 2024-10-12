@@ -92,7 +92,7 @@ Load video by a name instead of by index. For example: `https://videoarchive.leg
 | API List | https://www.bclaws.gov.bc.ca/civix/content/bills |
 | Bill | https://www.bclaws.gov.bc.ca/civix/document/id/bills/billsprevious/3rd42nd:gov11-3 |
 
-The list is actually difficult to navigate through, it's best to simply refer directly to the bill directly since they have a more uniform URL schema. The downside is that the current session is under a different namespace. 
+The list is actually difficult to navigate through, it's best to simply refer directly to the bill since they have a more uniform URL schema. The downside is that the current session is under a different namespace. 
 
 The URL format is `https://www.bclaws.gov.bc.ca/civix/document/id/bills/{namespace}/{session}{parliament}:{type}{index}-{reading}`
 
