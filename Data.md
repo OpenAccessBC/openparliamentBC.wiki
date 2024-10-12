@@ -83,6 +83,15 @@ The number of seconds after the true beginning of the video to start at. Ignores
 #### fk
 Load video by a name instead of by index. For example: `https://videoarchive.leg.bc.ca/Harmony/en/PowerBrowser/PowerBrowserV2?fk=202405151330-house`. Used to link videos directly from the Hansard scripts, which have this exact name in the `data-fk` attribute.
 
+## Bills
+TODO
+
+## Members
+TODO
+
+## Disclosures
+TODO
+
 ## Other Datasets
 * [BC Data Catalogue](https://catalogue.data.gov.bc.ca/)
   * [BC Data Catalogue API](https://open.canada.ca/data/en/dataset/a2a2130b-e853-49e8-9b30-1d0c735aa3d9)
