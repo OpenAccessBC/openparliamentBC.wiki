@@ -29,10 +29,23 @@ Possible contexts (`class=`):
 * `amendment` - Providing amendments to whatever is being discussed.
 
 ### HTML Tags and Attributes (2008)
-
+Similar to the 2017 version with the following differences:
+* No data timestamps on blurbs.
+* All classes are in upper camel case.
+  * Amendments are combined i.e. `AmendmentLevel1`.
+  * `TimeLine` - Entirely different. Is a broken video link with the number of seconds passed in the text between square brackets.
+  * `StyleLineTime` - Doesn't necessarily involve a time.
+  * `SpeakerBegins` - Doesn't contain an id.
+* Everything is at the top level of the body so there are a few extra tags and things are kind of mushed together.
 
 ### HTML Tags and Attributes (old)
-
+* No classes.
+* Timestamps are placed every 15 minutes with `align="right"`.
+* `p` is used for blurbs.
+* `blockquote` is used for amendments.
+* The person speaking (attribution) has their name bolded instead, same text formatting as the others.
+* `h2` for subject change.
+* `align="center"` either for page numbers or topics (i.e. bills).
 
 ## Video
 Videos are linked from Hansard list as well.
