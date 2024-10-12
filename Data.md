@@ -92,6 +92,20 @@ TODO
 ## Disclosures
 TODO
 
+## Abbreviations
+Possible abbreviations, taken from an old document.
+
+* **Amdt** - Amendment
+* **Sec** - Section
+* **Q** - Question
+* **A** - Answer
+* **M** - Motion
+* **1R** - First reading
+* **2R** - Second reading
+* **3R** - Third reading
+* **C** - Committee state
+* **RA** - Royal assent
+
 ## Other Datasets
 * [BC Data Catalogue](https://catalogue.data.gov.bc.ca/)
   * [BC Data Catalogue API](https://open.canada.ca/data/en/dataset/a2a2130b-e853-49e8-9b30-1d0c735aa3d9)
