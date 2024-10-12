@@ -45,7 +45,7 @@ Similar to the 2017 version with the following differences:
 * `blockquote` is used for amendments.
 * The person speaking (attribution) has their name bolded instead, same text formatting as the others.
 * `h2` for subject change.
-* `align="center"` either for page numbers or topics (i.e. bills).
+* `align="center"` either for page numbers or topics (i.e. bills) which will be bolded.
 
 ## Video
 Videos are linked from Hansard list as well.
