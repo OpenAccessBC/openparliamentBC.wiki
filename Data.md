@@ -6,20 +6,45 @@
 | direct html | https://lims.leg.bc.ca/hdms/file/Debates/42nd5th/20240516am-Hansard-n440.html |
 | pdf | https://www.leg.bc.ca/hansard-content/Debates/42nd5th/20240516am-Hansard-n440.pdf |
 
+### HTML Tags and Attributes (2017)
+Each section is in a div tag, which has a `data-fk` attribute used to link directly to a video (see [#fk](#fk)).
+
+Votes are in a `table.division-table`. Both YEAS and NAYS are part of the same table, so it needs to be processed linearly. The headings for YEAS and NAYS use the `division-header` class on a `p` tag in a single-celled row (these two properties along with the contents are the only ways to distinguish them from other rows). Votes are by last name in a `division-name` class following the YEAS/NAYS header (usually 3 per row, but who cares). The first name initial is used to disambiguate between two of the same last names. The final row can contain blank spaces for names if there aren't enough to fill it.
+
+Blurbs are each in their own p tag which separate who is speaking. They each contain a `class` specifying the context, `data-timefromstart` is the number of seconds since beginning which I think syncs up with the video, and `data-timeofday` is the exact datetime when the blurb began in `YYYYMMDDHHMMSS` format. Not all contexts contain the time (procedure related classes don't).
+
+Possible contexts (`class=`):
+* `speaker-begins` - Someone is starting a speech, contains a span with `class="attribution"`, an id, and their name in the text (can contain their title, initial, last name), also has a colon.
+* `speaker-continues` - Should retain the same speaker as previously.
+* `timeline` - I don't quite understand this one, contains an `a` tag with `class="timestamp"`, `id` in the format `debateId:time` i.e. `439B:1340` (script URL contains `n439.html`), time is 1:40pm. I think it only really matters in older debate scripts (and PDF).
+* `procedure-heading` - They are moving on to a specific procedure. The text can contain `<br>`. For example, `Introduction and<br>First Reading of Bills`.
+* `subject-heading` - Specific subject within the procedure. Bills contain a link with `name` attribute starting with the word `bill` followed by the bill number, followed by its reading. For example, `<a name="billm227-1R"></a>` is for bill M227 and is the first reading. This is followed by the bill title, for example `BILL M227 — SOCIAL WORKERS <br>AMENDMENT ACT, 2024`. There can be extra whitespace and newlines in it as well.
+* `styleline` - Seems like a narration of what is happening that isn't spoken.
+* `styleline-time` - Same as above but it involves a time.
+* `blockquote` - This is just part of the speech from the previous blurb, but it's quoted from something (they are reading directly from something).
+* `motion` - Part of the speech from the previous blurb, but is a request for a motion.
+* `motion-indented` - This is just a part of the motion, but contains whatever formatting.
+* `chair-change` - Person in chair switched or whatever.
+* `chair-change-mid-speech` - Same as above but while someone is speaking.
+* `amendment` - Providing amendments to whatever is being discussed.
+
+### HTML Tags and Attributes (2008)
+
+
+### HTML Tags and Attributes (old)
+
+
 ## Video
-Video is linked from Hansard list as well.
+Videos are linked from Hansard list as well.
 
-| What | Example Link | Notes |
-|------|--------------|-------|
-| video list | https://videoarchive.leg.bc.ca/Harmony/en/View/EventListView/20241012/320 | |
-| video list for specific day | https://videoarchive.leg.bc.ca/Harmony/en/View/Calendar/20241007 | |
-| video only w/ time range | https://videoarchive.leg.bc.ca/Harmony/en/PowerBrowser/PowerBrowserV2/20241012/320/14296?viewMode=3&mediastarttime=20240516095948&mediaendtime=20240516173948 | |
-| video | https://videoarchive.leg.bc.ca/Harmony/en/PowerBrowser/PowerBrowserV2/20241012/320/14296 | |
+| What | Example Link |
+|------|--------------|
+| video list | https://videoarchive.leg.bc.ca/Harmony/en/View/EventListView/20241012/320 |
+| video list for specific day | https://videoarchive.leg.bc.ca/Harmony/en/View/Calendar/20241007 |
+| video | https://videoarchive.leg.bc.ca/Harmony/en/PowerBrowser/PowerBrowserV2/20241012/320/14296 |
 
-### Video Parameters
-Example of a full URL with params: `https://videoarchive.leg.bc.ca/Harmony/en/PowerBrowser/PowerBrowserV2/20241012/320/14296?viewMode=3&mediastarttime=20240516095948&mediaendtime=20240516173948`
-
-The only real important part of the URL is the final number which is the video ID (i.e. 14296), the other 2 numeric components are simply the search date and search filter from the previous page and can be zero'd. There is also an alternative URL, see the [fk parameter](#fk).
+### Video Link Parameters
+The only real important part of the video URL is the final number which is the video ID (i.e. 14296), the other 2 numeric components are simply the search date and search filter from the previous page and can be zero'd. There is also an alternative URL, see the [fk parameter](#fk).
 
 #### viewMode
 Display layout.
