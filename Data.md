@@ -48,6 +48,7 @@ Similar to the 2017 version with the following differences:
 * `h2` for subject change.
 * `align="center"` either for page numbers or topics (i.e. bills) which will be bolded.
 
+
 ## Video
 Videos are linked from Hansard list as well.
 
@@ -83,6 +84,7 @@ The number of seconds after the true beginning of the video to start at. Not inf
 #### fk
 Load video by a name instead of by index. For example: `https://videoarchive.leg.bc.ca/Harmony/en/PowerBrowser/PowerBrowserV2?fk=202405151330-house`. Used to link videos directly from the Hansard scripts, which have this exact name in the `data-fk` attribute.
 
+
 ## Bills
 | What | Example Link |
 |------|--------------|
@@ -103,7 +105,17 @@ The URL format is `https://www.bclaws.gov.bc.ca/civix/document/id/bills/{namespa
 
 
 ## Members
-TODO
+### New Format
+* Example: https://www.leg.bc.ca/members/39th-Parliament/Falcon-Kevin
+* Direct: https://dyn.leg.bc.ca/mla-bio?name=Falcon-Kevin&parliament=39th
+
+### Old List
+* Example: https://www.leg.bc.ca/hansard-content/Index/35th1st/alphamla.htm
+
+### Really Old Lists
+* http://www.llbc.leg.bc.ca/public/pubdocs/bcdocs2014_2/543259/2002-2013-electionhistory.pdf
+* http://www.llbc.leg.bc.ca/public/pubdocs/bcdocs/354968/electhistvol2.pdf
+* http://www.llbc.leg.bc.ca/public/PubDocs/bcdocs2018/37907/37907_Electoral_history_of_British_Columbia_1871_1986.pdf
 
 ## Disclosures
 TODO
