@@ -105,17 +105,21 @@ The URL format is `https://www.bclaws.gov.bc.ca/civix/document/id/bills/{namespa
 
 
 ## Members
-### New Format
+### New Member Pages
 * Example: https://www.leg.bc.ca/members/39th-Parliament/Falcon-Kevin
 * Direct: https://dyn.leg.bc.ca/mla-bio?name=Falcon-Kevin&parliament=39th
 
-### Old List
+Members have individual pages with portrait and short biography. Starts from the 36th parliament. This is the type of page to be linked from the "Elsewhere" section on their page.
+
+### Old Lists
 * Example: https://www.leg.bc.ca/hansard-content/Index/35th1st/alphamla.htm
 
-### Really Old Lists
-* http://www.llbc.leg.bc.ca/public/pubdocs/bcdocs2014_2/543259/2002-2013-electionhistory.pdf
-* http://www.llbc.leg.bc.ca/public/pubdocs/bcdocs/354968/electhistvol2.pdf
-* http://www.llbc.leg.bc.ca/public/PubDocs/bcdocs2018/37907/37907_Electoral_history_of_British_Columbia_1871_1986.pdf
+From `29th1st` (1970) to `37th6th` (2005). Contains a list of all MLAs, their party affiliation, and their constituency.
+
+### Historical Lists
+* [Electoral History of British Columbia (Supplement, 2002-2013)](http://www.llbc.leg.bc.ca/public/pubdocs/bcdocs2014_2/543259/2002-2013-electionhistory.pdf)
+* [Electoral History of British Columbia (Supplement, 1987-2001)](http://www.llbc.leg.bc.ca/public/pubdocs/bcdocs/354968/electhistvol2.pdf)
+* [Electoral History of British Columbia 1871-1986](http://www.llbc.leg.bc.ca/public/PubDocs/bcdocs2018/37907/37907_Electoral_history_of_British_Columbia_1871_1986.pdf)
 
 ## Disclosures
 TODO
