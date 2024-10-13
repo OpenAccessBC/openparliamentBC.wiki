@@ -103,6 +103,7 @@ The URL format is `https://www.bclaws.gov.bc.ca/civix/document/id/bills/{namespa
 * `index` - Bill index, starting from 1 (for actual bill numbers, members bills add 200, private bills add 400)
 * `reading` - `1`, `2`, or `3` for first, second, third reading respectively
 
+For example, if the Hansard debate has a reference to `billm227-1R`, in this case the link would contain `:m27-1`.
 
 ## Members
 ### New Member Pages
