@@ -6,7 +6,7 @@
 | direct html | https://lims.leg.bc.ca/hdms/file/Debates/42nd5th/20240516am-Hansard-n440.html |
 | pdf | https://www.leg.bc.ca/hansard-content/Debates/42nd5th/20240516am-Hansard-n440.pdf |
 
-### HTML Tags and Attributes (2017)
+### HTML Tags and Attributes (2017-current)
 Each section is in a div tag, which has a `data-fk` attribute used to link directly to a video (see [#fk](#fk)).
 
 Votes are in a `table.division-table`. Both YEAS and NAYS are part of the same table, so it needs to be processed linearly. The headings for YEAS and NAYS use the `division-header` class on a `p` tag in a single-celled row (these two properties along with the contents are the only ways to distinguish them from other rows). Votes are by last name in a `division-name` class following the YEAS/NAYS header (usually 3 per row, but who cares). The first name initial is used to disambiguate between two of the same last names. The final row can contain blank spaces for names if there aren't enough to fill it.
@@ -28,7 +28,7 @@ Possible contexts (`class=`):
 * `chair-change-mid-speech` - Same as above but while someone is speaking.
 * `amendment` - Providing amendments to whatever is being discussed.
 
-### HTML Tags and Attributes (2008)
+### HTML Tags and Attributes (2008-2016)
 Similar to the 2017 version with the following differences:
 * Everything is at the top level of the body so there are a few extra tags and things are kind of mushed together.
 * No data timestamps on blurbs.
@@ -39,7 +39,7 @@ Similar to the 2017 version with the following differences:
   * `StyleLineTime` - Doesn't necessarily involve a time.
   * `SpeakerBegins` - Doesn't contain an id.
 
-### HTML Tags and Attributes (old)
+### HTML Tags and Attributes (1970-2007)
 * No classes.
 * Timestamps are placed every 15 minutes with `align="right"`.
 * `p` is used for blurbs.
@@ -48,9 +48,8 @@ Similar to the 2017 version with the following differences:
 * `h2` for subject change.
 * `align="center"` either for page numbers or topics (i.e. bills) which will be bolded.
 
-
 ## Video
-Videos are linked from Hansard list as well.
+Videos are linked from Hansard list as well. They go as far back as 2003.
 
 | What | Example Link |
 |------|--------------|
@@ -92,7 +91,7 @@ Load video by a name instead of by index. For example: `https://videoarchive.leg
 | API List | https://www.bclaws.gov.bc.ca/civix/content/bills |
 | Bill | https://www.bclaws.gov.bc.ca/civix/document/id/bills/billsprevious/3rd42nd:gov11-3 |
 
-The list is actually difficult to navigate through, it's best to simply refer directly to the bill since they have a more uniform URL schema. The downside is that the current session is under a different namespace. 
+The list is actually difficult to navigate through, it's best to simply refer directly to the bill since they have a more uniform URL schema. The downside is that the current session is under a different namespace. Bill documents in this format are available as far back as 1996.
 
 The URL format is `https://www.bclaws.gov.bc.ca/civix/document/id/bills/{namespace}/{session}{parliament}:{type}{index}-{reading}`
 
@@ -151,6 +150,7 @@ Possible abbreviations, taken from an old document.
 * Historical Newspapers
   * [ProQuest British Columbia Historical Newspapers](https://discover.clarivate.com/ProQuest_BCHistoricalNewspapers) (from as far back as 1884)
   * [BC Historical Newspapers - UBC Library Open Collections](https://open.library.ubc.ca/collections/bcnewspapers)
+* [Archived Journals of the Legislative Assembly](https://archives.leg.bc.ca/civix/content/leg_archives/legarchives/?xsl=/templates/browse.xsl) (from as far back as 1851)
 
 ## Other Sites
 * [Elections BC](https://elections.bc.ca/)
