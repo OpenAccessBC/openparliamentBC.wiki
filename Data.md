@@ -11,7 +11,7 @@ Each section is in a div tag, which has a `data-fk` attribute used to link direc
 
 Votes are in a `table.division-table`. Both YEAS and NAYS are part of the same table, so it needs to be processed linearly. The headings for YEAS and NAYS use the `division-header` class on a `p` tag in a single-celled row (these two properties along with the contents are the only ways to distinguish them from other rows). Votes are by last name in a `division-name` class following the YEAS/NAYS header (usually 3 per row, but who cares). The first name initial is used to disambiguate between two of the same last names. The final row can contain blank spaces for names if there aren't enough to fill it.
 
-Blurbs are each in their own p tag which separate who is speaking. They each contain a `class` specifying the context, `data-timefromstart` is the number of seconds since beginning which I think syncs up with the video, and `data-timeofday` is the exact datetime when the blurb began in `YYYYMMDDHHMMSS` format. Not all contexts contain the time (procedure related classes don't).
+Blurbs are each in their own p tag which separate who is speaking. They each contain a `class` specifying the context, `data-timefromstart` is the number of seconds since beginning which I think syncs up with the video, and `data-timeofday` is the exact datetime when the blurb began in `YYYYMMDDhhmmss` format. Not all contexts contain the time (procedure related classes don't).
 
 Possible contexts (`class=`):
 * `speaker-begins` - Someone is starting a speech, contains a span with `class="attribution"`, an id, and their name in the text (can contain their title, initial, last name), also has a colon.
@@ -72,10 +72,10 @@ Display layout.
 | 4     | No home bar, no title. |
 
 #### mediastarttime
-The point in time that the video will start at, in the format `YYYYMMDDHHMMSS`. You can't seek before this time.
+The point in time that the video will start at, in the format `YYYYMMDDhhmmss`. You can't seek before this time.
 
 #### mediaendtime
-The point in time that the video will end at, in the format `YYYYMMDDHHMMSS`. You can't seek or watch after this time (video ends).
+The point in time that the video will end at, in the format `YYYYMMDDhhmmss`. You can't seek or watch after this time (video ends).
 
 #### startposition
 The number of seconds after the true beginning of the video to start at. Not influenced by `mediastarttime`.
