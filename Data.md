@@ -49,7 +49,7 @@ Similar to the 2017 version with the following differences:
 * `align="center"` either for page numbers or topics (i.e. bills) which will be bolded.
 
 ## Video
-Videos are linked from Hansard list as well. They go as far back as 2003.
+Videos are linked from Hansard list as well. They go as far back as 2003. Important to note that the closed captions are **NOT** reliable or accurate.
 
 | What | Example Link |
 |------|--------------|
