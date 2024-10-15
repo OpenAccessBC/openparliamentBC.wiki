@@ -121,6 +121,9 @@ From `29th1st` (1970) to `37th6th` (2005). Contains a list of all MLAs, their pa
 * [Electoral History of British Columbia (Supplement, 1987-2001)](http://www.llbc.leg.bc.ca/public/pubdocs/bcdocs/354968/electhistvol2.pdf)
 * [Electoral History of British Columbia 1871-1986](http://www.llbc.leg.bc.ca/public/PubDocs/bcdocs2018/37907/37907_Electoral_history_of_British_Columbia_1871_1986.pdf)
 
+### Wikipedia
+[Wikipedia](https://en.wikipedia.org/wiki/1st_Parliament_of_British_Columbia) seems to have all the members of parliaments listed for all sessions.
+
 ## Disclosures
 TODO
 
