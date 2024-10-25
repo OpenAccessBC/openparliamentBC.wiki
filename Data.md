@@ -97,7 +97,7 @@ The URL format is `https://www.bclaws.gov.bc.ca/civix/document/id/bills/{namespa
 
 * `namespace` - Either `billscurrent` or `billsprevious`
 * `session` - `1st`, `2nd`, `3rd`, etc.
-* `parliament` - `41st`, `42nd`, etc
+* `parliament` - `41st`, `42nd`, etc.
 * `type` - `gov` for government bills, `m` for members' bills, `pr` for private bills
 * `index` - Bill index, starting from 1 (for actual bill numbers, members bills add 200, private bills add 400)
 * `reading` - `1`, `2`, or `3` for first, second, third reading respectively
@@ -121,25 +121,29 @@ From `29th1st` (1970) to `37th6th` (2005). Contains a list of all MLAs, their pa
 * [Electoral History of British Columbia (Supplement, 1987-2001)](http://www.llbc.leg.bc.ca/public/pubdocs/bcdocs/354968/electhistvol2.pdf)
 * [Electoral History of British Columbia 1871-1986](http://www.llbc.leg.bc.ca/public/PubDocs/bcdocs2018/37907/37907_Electoral_history_of_British_Columbia_1871_1986.pdf)
 
-### Wikipedia
-[Wikipedia](https://en.wikipedia.org/wiki/1st_Parliament_of_British_Columbia) seems to have all the members of parliaments listed for all sessions.
+### Other Sources
+* [Wikipedia](https://en.wikipedia.org/wiki/1st_Parliament_of_British_Columbia) seems to have all the members of parliaments listed for all sessions.
+* [WikiData](https://www.wikidata.org/) - Linked from Wikipedia, has some information about most people already in machine readable format (image, birth, death, gender).
+* [Parliamentarians](https://lop.parl.ca/sites/ParlInfo/default/en_CA/People/parliamentarians) - Federal site but anyone who held a federal role in any capacity will also have all their provincial roles listed alongside their birth, death, gender, and professions.
+* [Dictionary of Canadian Biography](https://www.biographi.ca/en/) - Used as a source for some Wikipedia articles, has portraits of people.
 
 ## Disclosures
 TODO
 
 ## Abbreviations
-Possible abbreviations, taken from an old document.
+Possible abbreviations.
 
 * **Amdt** - Amendment
 * **Sec** - Section
 * **Q** - Question
 * **A** - Answer
-* **M** - Motion
+* **M** - Motion (or Member bill)
 * **1R** - First reading
 * **2R** - Second reading
 * **3R** - Third reading
 * **C** - Committee state
 * **RA** - Royal assent
+* **PR** - Private bill
 
 ## Other Datasets
 * [BC Data Catalogue](https://catalogue.data.gov.bc.ca/)
@@ -150,10 +154,12 @@ Possible abbreviations, taken from an old document.
 * [BC Laws Publications](https://www.bclaws.gov.bc.ca/)
 * [BCER GIS Open Data Portal](https://data-bc-er.opendata.arcgis.com/)
 * [UBC Library Open Collections](https://open.library.ubc.ca/)
-* Historical Newspapers
+* Historical
   * [ProQuest British Columbia Historical Newspapers](https://discover.clarivate.com/ProQuest_BCHistoricalNewspapers) (from as far back as 1884)
   * [BC Historical Newspapers - UBC Library Open Collections](https://open.library.ubc.ca/collections/bcnewspapers)
-* [Archived Journals of the Legislative Assembly](https://archives.leg.bc.ca/civix/content/leg_archives/legarchives/?xsl=/templates/browse.xsl) (from as far back as 1851)
+  * [BC Archives](https://search-bcarchives.royalbcmuseum.bc.ca/)
+  * [Archived Journals of the Legislative Assembly](https://archives.leg.bc.ca/civix/content/leg_archives/legarchives/?xsl=/templates/browse.xsl) (from as far back as 1851)
+
 
 ## Other Sites
 * [Elections BC](https://elections.bc.ca/)
