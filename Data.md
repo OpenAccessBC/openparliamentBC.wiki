@@ -158,6 +158,7 @@ Possible abbreviations.
   * [ProQuest British Columbia Historical Newspapers](https://discover.clarivate.com/ProQuest_BCHistoricalNewspapers) (from as far back as 1884)
   * [BC Historical Newspapers - UBC Library Open Collections](https://open.library.ubc.ca/collections/bcnewspapers)
   * [BC Archives](https://search-bcarchives.royalbcmuseum.bc.ca/)
+  * [MemoryBC](https://www.memorybc.ca/actor/browse)
   * [Archived Journals of the Legislative Assembly](https://archives.leg.bc.ca/civix/content/leg_archives/legarchives/?xsl=/templates/browse.xsl) (from as far back as 1851)
 
 
